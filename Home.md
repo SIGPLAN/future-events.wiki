@@ -2,14 +2,10 @@
 
 ***
 ### 2015 POPL 
-**General chair:** Sriram Rajamani
-
-**Program Chair:** David Walker
-
-**Location: **TIFR - Mumbai - India
-
-**Dates:** January 11-18 2015 (Main conference: January 15-17) 
-
+**General chair:** Sriram Rajamani<br>
+**Program Chair:** David Walker<br>
+**Location:** TIFR - Mumbai - India<br>
+**Dates:** January 11-18 2015<br>
 **URL:** http://popl.mpi-sws.org/2015/
 
 ### 2015 SPLASH
