@@ -11,7 +11,7 @@
 **General chair:** Sriram Rajamani<br>
 **Program Chair:** David Walker<br>
 **Location:** TIFR - Mumbai - India<br>
-**Dates:** January 11-18 2015<br>
+**Dates:** January 11-18<br>
 **URL:** http://popl.mpi-sws.org/2015/
 
 ### 2015 SPLASH
@@ -58,7 +58,7 @@
 **Program Chair:** TBD<br>
 **Location:** Nara, Japan<br>
 **Dates:** September 18-24 2016<br>
-**URL: ** TBD
+**URL:** TBD
 
 ### 2016 PLDI
 **General chair:** Chandra Krintz<br>
@@ -66,8 +66,6 @@
 **Location:** TBD, USA<br>
 **Dates:** TBD<br>
 **URL:** TBD
-
-***
 
 # 2017
 
