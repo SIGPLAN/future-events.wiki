@@ -1,18 +1,26 @@
-# 15
+# 2015
 
 ***
 ### 2015 POPL 
 **General chair:** Sriram Rajamani
+
 **Program Chair:** David Walker
+
 **Location: **TIFR - Mumbai - India
+
 **Dates:** January 11-18 2015 (Main conference: January 15-17) 
+
 **URL:** http://popl.mpi-sws.org/2015/
 
 ### 2015 SPLASH
 **General chair:** Jonathan Aldrich
+
 **Program Chair:** Patrick Eugster
+
 **Location:** Pittsburgh - USA
+
 **Dates:** TBD
+
 **URL:** http://2015.splashcon.org (not yet active)
 
 ### 2015 ICFP
