@@ -1,3 +1,9 @@
+### Current steering committee chairs:
+**SPLASH:** Crista Lopes<br>
+**PLDI:** Jan Vitek<br>
+**ICFP:** Peter Thiemann<br>
+**POPL:** Suresh Jagannathan<br> 
+
 # 2015
 
 ***
