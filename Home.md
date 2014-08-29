@@ -9,61 +9,56 @@
 **URL:** http://popl.mpi-sws.org/2015/
 
 ### 2015 SPLASH
-**General chair:** Jonathan Aldrich
-
-**Program Chair:** Patrick Eugster
-
-**Location:** Pittsburgh - USA
-
-**Dates:** TBD
-
+**General chair:** Jonathan Aldrich<br>
+**Program Chair:** Patrick Eugster<br>
+**Location:** Pittsburgh - USA<br>
+**Dates:** TBD<br>
 **URL:** http://2015.splashcon.org (not yet active)
 
 ### 2015 ICFP
-**General chair:** Kathleen Fisher
-**Program Chair:** John Reppy
-**Location:** Hyatt Regency - Vancouver - Canada
-**Dates:** August 30 - September 5  2015 (Main conference September 1-3)
+**General chair:** Kathleen Fisher<br>
+**Program Chair:** John Reppy<br>
+**Location:** Hyatt Regency - Vancouver - Canada<br>
+**Dates:** August 30 - September 5<br>
 **URL:** http://icfpconference.org/icfp2015 (not yet active)
 
 ### 2015 PLDI
-**General chair:** David Grove
-**Program Chair:** Steve Blackburn
-**Location:** Oregon Convention Centre - Portland - USA
-**Dates:** June 13-17 2015
+**General chair:** David Grove<br>
+**Program Chair:** Steve Blackburn<br>
+**Location:** Oregon Convention Centre - Portland<br>
+**Dates:** June 13-17<br>
 **URL:** http://conf.researchr.org/home/pldi2015
-
 
 # 2016
 
 ***
 
 ### 2016 POPL
-**General chair:** Ras Bodik 
-**Program Chair:** Rupak Majundar
-**Location:** USA
-**Dates:** TBD
+**General chair:** Ras Bodik <br>
+**Program Chair:** Rupak Majundar<br>
+**Location:** USA<br>
+**Dates:** TBD<br>
 **URL:** http://popl.mpi-sws.org/2016/ (Not yet active)
 
 ### 2016 SPLASH
-**General chair:** Eelco Visser
-**Program Chair:** Yannis Smaragdakis
-**Location:** Netherlands
-**Dates:** TBD
+**General chair:** Eelco Visser<br>
+**Program Chair:** Yannis Smaragdakis<br>
+**Location:** Netherlands<br>
+**Dates:** TBD<br>
 **URL:** http://2016.splashcon.org (Not yet active)
 
 ### 2016 ICFP
-**General chair:** Jacques Garrigue & Gabrielle Keller
-**Program Chair:** TBD
-**Location:** Nara, Japan
-**Dates:** September 18-24 2016
+**General chair:** Jacques Garrigue & Gabrielle Keller<br>
+**Program Chair:** TBD<br>
+**Location:** Nara, Japan<br>
+**Dates:** September 18-24 2016<br>
 **URL: ** TBD
 
 ### 2016 PLDI
-**General chair:** Chandra Krintz
-**Program Chair:** TBD
-**Location:** TBD, USA
-**Dates:** TBD
+**General chair:** Chandra Krintz<br>
+**Program Chair:** TBD<br>
+**Location:** TBD, USA<br>
+**Dates:** TBD<br>
 **URL:** TBD
 
 ***
