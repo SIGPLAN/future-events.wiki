@@ -65,7 +65,7 @@
 
 ### 2016 PLDI
 **General chair:** Chandra Krintz<br>
-**Program Chair:** TBD<br>
+**Program Chair:** Emery Berger<br>
 **Location:** TBD, USA<br>
 **Dates:** TBD<br>
 **URL:** TBD
