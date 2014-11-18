@@ -46,7 +46,7 @@
 **General chair:** Ras Bodik <br>
 **Program Chair:** Rupak Majundar<br>
 **Location:** USA<br>
-**Dates:** TBD<br>
+**Dates:** Florida<br>
 **URL:** http://popl.mpi-sws.org/2016/ (Not yet active)
 
 ### 2016 SPLASH
@@ -73,3 +73,10 @@
 # 2017
 
 ***
+
+### 2017 PLDI
+**General chair:** Albert Cohen<br>
+**Program Chair:** TBD<br>
+**Location:** Barcelona, Spain<br>
+**Dates:** TBD<br>
+**URL:** TBD
