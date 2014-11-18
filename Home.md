@@ -45,8 +45,8 @@
 ### 2016 POPL
 **General chair:** Ras Bodik <br>
 **Program Chair:** Rupak Majundar<br>
-**Location:** USA<br>
-**Dates:** Florida<br>
+**Location:** Florida, USA<br>
+**Dates:** TBD<br>
 **URL:** http://popl.mpi-sws.org/2016/ (Not yet active)
 
 ### 2016 SPLASH
