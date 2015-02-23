@@ -22,14 +22,14 @@
 **Program Chair:** Patrick Eugster<br>
 **Location:** Pittsburgh - USA<br>
 **Dates:** TBD<br>
-**URL:** http://2015.splashcon.org (not yet active)
+**URL:** http://2015.splashcon.org
 
 ### 2015 ICFP
 **General chair:** Kathleen Fisher<br>
 **Program Chair:** John Reppy<br>
 **Location:** Hyatt Regency - Vancouver - Canada<br>
 **Dates:** August 30 - September 5<br>
-**URL:** http://icfpconference.org/icfp2015 (not yet active)
+**URL:** http://icfpconference.org/icfp2015
 
 ### 2015 PLDI
 **General chair:** David Grove<br>
@@ -47,7 +47,7 @@
 **Program Chair:** Rupak Majundar<br>
 **Location:** Florida, USA<br>
 **Dates:** TBD<br>
-**URL:** http://popl.mpi-sws.org/2016/ (Not yet active)
+**URL:** http://popl.mpi-sws.org/2016/
 
 ### 2016 SPLASH
 **General chair:** Eelco Visser<br>
