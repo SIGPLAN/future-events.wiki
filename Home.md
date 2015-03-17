@@ -21,7 +21,7 @@
 **General chair:** Jonathan Aldrich<br>
 **Program Chair:** Patrick Eugster<br>
 **Location:** Pittsburgh - USA<br>
-**Dates:** TBD<br>
+**Dates:** Sun 25 - Fri 30 October 2015<br>
 **URL:** http://2015.splashcon.org
 
 ### 2015 ICFP
@@ -31,7 +31,7 @@
 **Dates:** August 30 - September 5<br>
 **URL:** http://icfpconference.org/icfp2015
 
-### 2015 PLDI
+### 2015 PLDI with FCRC
 **General chair:** David Grove<br>
 **Program Chair:** Steve Blackburn<br>
 **Location:** Oregon Convention Centre - Portland<br>
@@ -103,4 +103,3 @@
 **Location:** <br>
 **Dates:** TBD<br>
 **URL:** TBD
-
