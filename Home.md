@@ -67,7 +67,7 @@
 **General chair:** Chandra Krintz<br>
 **Program Chair:** Emery Berger<br>
 **Location:** Santa Barbara, USA<br>
-**Dates:** TBD<br>
+**Dates:** June 13-17, 2016<br>
 **URL:** TBD
 
 # 2017
