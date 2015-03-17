@@ -66,7 +66,7 @@
 ### 2016 PLDI
 **General chair:** Chandra Krintz<br>
 **Program Chair:** Emery Berger<br>
-**Location:** TBD, USA<br>
+**Location:** Santa Barbara, USA<br>
 **Dates:** TBD<br>
 **URL:** TBD
 
@@ -74,9 +74,10 @@
 
 ***
 
-### 2017 PLDI
+### 2017 PLDI  (with ECRC)
 **General chair:** Albert Cohen<br>
-**Program Chair:** TBD<br>
+**Program Chair:** Martin Vechev<br>
 **Location:** Barcelona, Spain<br>
 **Dates:** TBD<br>
 **URL:** TBD
+
