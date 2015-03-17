@@ -5,7 +5,7 @@
 **SPLASH:** Crista Lopes<br>
 **PLDI:** Jan Vitek<br>
 **ICFP:** Greg Morrisett<br>
-**POPL:** Suresh Jagannathan<br> 
+**POPL:** Sriram Rajamani<br> 
 
 # 2015
 
@@ -78,6 +78,29 @@
 **General chair:** Albert Cohen<br>
 **Program Chair:** Martin Vechev<br>
 **Location:** Barcelona, Spain<br>
+**Dates:** TBD<br>
+**URL:** TBD
+
+### 2017 SPLASH
+**General chair:** <br>
+**Program Chair:** <br>
+**Location:** <br>
+**Dates:** TBD<br>
+**URL:** TBD
+
+
+### 2017 POPL
+**General chair:** <br>
+**Program Chair:** <br>
+**Location:** <br>
+**Dates:** TBD<br>
+**URL:** TBD
+
+
+### 2017 ICFP
+**General chair:** <br>
+**Program Chair:** <br>
+**Location:** <br>
 **Dates:** TBD<br>
 **URL:** TBD
 
