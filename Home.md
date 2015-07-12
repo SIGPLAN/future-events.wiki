@@ -46,29 +46,29 @@
 **General chair:** Ras Bodik <br>
 **Program Chair:** Rupak Majundar<br>
 **Location:** Florida, USA<br>
-**Dates:** TBD<br>
-**URL:** http://popl.mpi-sws.org/2016/
+**Dates:** January 20-22<br>
+**URL:** http://conf.researchr.org/home/POPL-2016
 
 ### 2016 SPLASH
 **General chair:** Eelco Visser<br>
 **Program Chair:** Yannis Smaragdakis<br>
 **Location:** Netherlands<br>
-**Dates:** TBD<br>
-**URL:** http://2016.splashcon.org (Not yet active)
+**Dates:** October 30 - November 4<br>
+**URL:** http://2016.splashcon.org
 
 ### 2016 ICFP
 **General chair:** Jacques Garrigue & Gabrielle Keller<br>
 **Program Chair:** TBD<br>
 **Location:** Nara, Japan<br>
 **Dates:** September 18-24 2016<br>
-**URL:** TBD
+**URL:** http://conf.researchr.org/home/icfp-2016 (not yet really active)
 
 ### 2016 PLDI
 **General chair:** Chandra Krintz<br>
 **Program Chair:** Emery Berger<br>
 **Location:** Santa Barbara, USA<br>
 **Dates:** June 13-17, 2016<br>
-**URL:** TBD
+**URL:** http://conf.researchr.org/home/pldi-2016
 
 # 2017
 
