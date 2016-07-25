@@ -61,7 +61,7 @@
 **Program Chair:** Eijiro Sumii<br>
 **Location:** Nara, Japan<br>
 **Dates:** September 18-24 2016<br>
-**URL:** http://conf.researchr.org/home/icfp-2016 (not yet really active)
+**URL:** http://conf.researchr.org/home/icfp-2016
 
 ### 2016 PLDI
 **General chair:** Chandra Krintz<br>
