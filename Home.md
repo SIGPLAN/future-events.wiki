@@ -4,7 +4,7 @@
 ### Current steering committee chairs:
 **SPLASH:** Crista Lopes<br>
 **PLDI:** Jan Vitek<br>
-**ICFP:** Greg Morrisett<br>
+**ICFP:** Kathleen Fisher<br>
 **POPL:** Sriram Rajamani<br> 
 
 # 2015
@@ -98,8 +98,8 @@
 
 
 ### 2017 ICFP
-**General chair:** <br>
-**Program Chair:** <br>
-**Location:** <br>
-**Dates:** TBD<br>
-**URL:** TBD
+**General chair:** Jeremy Gibbons
+**Program Chair:** Mark Jones
+**Location:** Oxford, UK
+**Dates:** 3-9 September 2017<br>
+**URL:** http://icfp17.sigplan.org/
