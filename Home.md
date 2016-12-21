@@ -98,8 +98,8 @@
 
 
 ### 2017 ICFP
-**General chair:** Jeremy Gibbons
-**Program Chair:** Mark Jones
-**Location:** Oxford, UK
-**Dates:** 3-9 September 2017<br>
+**General chair:** Jeremy Gibbons<br />
+**Program Chair:** Mark Jones<br />
+**Location:** Oxford, UK<br />
+**Dates:** 3-9 September 2017<br />
 **URL:** http://icfp17.sigplan.org/
